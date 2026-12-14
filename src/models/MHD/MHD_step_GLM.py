@@ -495,7 +495,7 @@ def flux_calc_MHD_GLM(g, MHD, par, eos, c_h):
     
     #multiply the GLM residual to squared GLM speed + include damping speed 
     ResGLM = c_h**2 * ResGLM + MHD.bglm[Ngc:-Ngc, Ngc:-Ngc] * 0.1 * c_h /\
-        np.minimum(g.dx1[Ngc:-Ngc, Ngc:-Ngc], g.dx2[Ngc:-Ngc, Ngc:-Ngc])
+        np.minimum(g.dx1[Ngc:-Ngc, Ngc:-Ngc], g.dx2[Ngc:-Ngc, Ngc:-Ngc] * g.hx2[Ngc:-Ngc, Ngc:-Ngc])
         
     #curvature source terms 
     STv1, STv2, STv3, STm1, STm2, STm3 = curv_source_MHD_GLM(g, MHD)
