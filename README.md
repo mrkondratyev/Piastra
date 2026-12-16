@@ -10,7 +10,7 @@ break, and rebuild. It is meant for two kinds of people: a student meeting
 Godunov's method for the first time, and a researcher who wants to prototype a
 scheme this afternoon without fighting a build system.
 
-If you can read a `for` loop and an einsum-free NumPy slice, you can read all of
+If you can read an einsum-free NumPy slice, you can read all of
 Piastra.
 
 ---
